@@ -167,7 +167,8 @@ export default function App() {
             <span className="stat-lbl">Top wins</span>
           </div>
           <div className="stat">
-            <span className="stat-val">{players[0]?.name?.split(' ')[0] ?? '—'}</span>
+            <span className="stat-val" style={{ fontSize: '16px' }}>{players[0]?.name?.split(' ')[0] ?? '—'}</span>
+            <span className="stat-lbl" style={{ marginTop: '2px', fontWeight: '600', color: '#3b82f6' }}>{players[0]?.roll ?? ''}</span>
             <span className="stat-lbl">Leader</span>
           </div>
         </div>
